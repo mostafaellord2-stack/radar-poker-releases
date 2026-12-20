@@ -1,9 +1,9 @@
 {
-  "version": "1.12.0",
-  "build": 61,
-  "apk_url": "https://raw.githubusercontent.com/mostafaellord2-stack/radar-poker-releases/main/radar-poker-1.12.0.apk",
-  "sha256": "eb42c1c69502e23e99c339d6b67cc7fd448fbe875cf078e82885691d8bfa7075",
-  "size_bytes": 24366973,
-  "notes": "Radar Poker 1.12.0 - build 61",
-  "published_at": "2026-12-20T16:38:41Z"
+  "version": "1.14.0",
+  "build": 65,
+  "apk_url": "https://raw.githubusercontent.com/mostafaellord2-stack/radar-poker-releases/main/radar-poker-1.14.0.apk",
+  "sha256": "136542a0de2b9a83d51b61af3b0b12cdd5a8ee18589c4c720ec0ac48e9db8fa5",
+  "size_bytes": 24541356,
+  "notes": "Radar Poker 1.14.0 - build 65",
+  "published_at": "2026-12-20T17:08:12Z"
 }
