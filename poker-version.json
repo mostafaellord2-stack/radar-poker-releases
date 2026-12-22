@@ -1,0 +1,10 @@
+{
+  "version": "5.8.9",
+  "build": 589,
+  "package": "com.byte3d.poker",
+  "apk_url": "https://github.com/mostafaellord2-stack/radar-poker-releases/releases/latest/download/signed-store.apk",
+  "sha256": "fcd52f577a775ae5e61906433ab741be9aefb273765a26a9a69cda5f14d1fb58",
+  "size_bytes": 106858237,
+  "notes": "Radar Poker 5.8.9 (build 589) - username/password login, store with signed-token purchases, online bridge",
+  "published_at": "2026-12-22T23:09:11Z"
+}
