@@ -4,10 +4,10 @@
   "package": "com.byte3d.poker",
   "name": "Radar Poker Online",
   "apk_url": "https://github.com/mostafaellord2-stack/radar-poker-releases/releases/latest/download/RadarPokerOnline-5.8.9.apk",
-  "sha256": "ec3f04eb6e65ffc8c96440a057ed61f810d534fbacb3007e6d6914dac7797274",
-  "size_bytes": 71435707,
-  "notes": "Radar Poker Online 5.8.9 (build 589) - final build: warm socket bridge with device info, full prefs upload, internal store (6 items), single window, Facebook popup patch",
+  "sha256": "33bbece79ee22bfc4de4184bdce1186d8fd51b72eafb594cc15cd34285a3171d",
+  "size_bytes": 106837851,
+  "notes": "Radar Poker Online 5.8.9 (build 589) - rolled back to the warm build (arm64 + armeabi-v7a); the arm64-only final build would not open the game on the phone",
   "published_at": "2026-12-22T23:10:51Z",
-  "md5": "7a97a77083d3da45aedf578ff3a9efa3",
-  "asset_updated_at": "2026-12-23T06:58:57Z"
+  "md5": "a32323cf53e2c8a59fa03fc6c8f81fa3",
+  "asset_updated_at": "2026-12-23T07:04:18Z"
 }
