@@ -4,10 +4,10 @@
   "package": "com.byte3d.poker",
   "name": "Radar Poker Online",
   "apk_url": "https://github.com/mostafaellord2-stack/radar-poker-releases/releases/latest/download/RadarPokerOnline-5.8.9.apk",
-  "sha256": "8ec92cfeb9d8caee4ebc3384413f4e8330333077e89259c990edc68f783e6f93",
-  "size_bytes": 106837851,
-  "notes": "Radar Poker Online 5.8.9 (build 589) - username/password login, store with signed-token purchases, online bridge (thread build, no foreground service)",
+  "sha256": "85b50b0758c1a69d67c9d34c2b595794ec5e410e0e338bec9e2939c192505d6a",
+  "size_bytes": 106833755,
+  "notes": "Radar Poker Online 5.8.9 (build 589) - internal store (6 items, served by our server), single window (taskAffinity/launchMode), external store removed, Facebook popup patch",
   "published_at": "2026-12-22T23:10:51Z",
-  "md5": "0b4227bcd15adadb92ab0083ba360d6c",
-  "asset_updated_at": "2026-12-23T00:24:03Z"
+  "md5": "e9ce63789f69bbbfa0b6376cca41c8b4",
+  "asset_updated_at": "2026-12-23T06:14:56Z"
 }
